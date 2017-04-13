@@ -12,7 +12,9 @@ Não deixe de acompanhar o desenvolvimento da ferramenta! EasyCook: _Cozinhar nu
 
 ### Quem somos?
  
-Somos alunos de Engenharia de Software da Universidade de Brasília, Faculdade Gama. O projeto EasyCook teve seu desenvolvimento iniciado durante o primeiro semestre letivo do ano de 2017, na disciplina de Desenvolvimento de Software. Equipe de desenvolvimento atual:
+Somos alunos de Engenharia de Software da Universidade de Brasília, Faculdade Gama. O projeto EasyCook teve seu desenvolvimento iniciado durante o primeiro semestre letivo do ano de 2017, na disciplina de Desenvolvimento de Software. 
+
+A equipe de desenvolvimento atual é composta por:
 
 * [Augusto Vilarins](https://github.com/augustovilarins)
 * [João Egewarth](https://github.com/egewarth)
