@@ -1,6 +1,6 @@
 ### O que é?
 
-De acordo com [[1]](https://www.sebraecanvas.com/#/dashboard/pagina/duvidas-frequentes), o _Business Model Canvas_ (BMC) é uma espécie de mapa. Uma forma de resumir e esboçar os pontos chave de um determinado negócio.
+De acordo com [[1](https://www.sebraecanvas.com/#/dashboard/pagina/duvidas-frequentes)], o _Business Model Canvas_ (BMC) é uma espécie de mapa. Uma forma de resumir e esboçar os pontos chave de um determinado negócio.
 
 A teoria proposta inicialmente por Osterwalder permite descrever um negócio de forma objetiva, passando pelos 9 principais elementos que compõem uma empresa para responder as perguntas:
 - O que você gera?
