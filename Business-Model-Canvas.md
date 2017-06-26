@@ -18,15 +18,3 @@ Após analisar ambas propostas, a equipe do EasyCook decidiu pela utilização d
 ### BMC do EasyCook
 
 ![](https://github.com/EasyCookTeam/EasyCook-web/wiki/images/canvas.png)
-
-### Seções do BMC
-
-#### Parceiros Chave
-#### Atividades Chave
-#### Recursos Chave
-#### Proposta de Valor
-#### Relação com o Cliente
-#### Canais
-#### Segmentos de Mercado
-#### Estrutura de Custos
-#### Fontes de Renda
