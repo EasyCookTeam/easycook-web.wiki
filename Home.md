@@ -22,3 +22,6 @@ A equipe de desenvolvimento atual é composta por:
 * [Lucas Rufino](https://github.com/lucaslrt)
 * [Matheus Roberto](https://github.com/Matheus456)
 * [Sannya Arvelos](https://github.com/SannyaArvelos)
+
+
+**Obs.: Os históricos de edições dos documentos apresentados nessa _wiki_, não possuem total validade no que diz respeito a autoria da documentação, tendo em vista que a documentação possui origem em um repositório privado (Google Drive) e posteriormente é tornada pública por meio do _upload_ nesse repositório.**
