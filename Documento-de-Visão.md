@@ -72,9 +72,8 @@ O _EasyCook_ é uma aplicação que tem por objetivo facilitar o acesso a receit
 
 | Identificador da Característica | Identificador do Requisito | Descrição                                                                                                                                                                                                                        |
 |---------------------------------|----------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| CR01                            | RF01 RF02 
-RF03 RF04        | O sistema deverá permitir a criação de um perfil  O sistema deverá permitir a edição de um perfil  
-O sistema deverá permitir a visualização de um perfil  O sistema deverá permitir a exclusão de um perfil                      |
+| CR01                            | RF01                    RF02                   RF03                  RF04        | O sistema deverá permitir a criação de um perfil                                O sistema deverá permitir a edição de um perfil                             O sistema deverá permitir a visualização de um perfil           
+               O sistema deverá permitir a exclusão de um perfil                      |
 | CR02                            | RF05  RF06  RF07  RF08     | O sistema deverá permitir a inserção de um ingrediente  O sistema deverá permitir a edição de um ingrediente  O sistema deverá permitir a visualização de um ingrediente  O sistema deverá permitir a exclusão de um ingrediente |
 | CR03                            | RF09                       | O sistema deverá permitir a pesquisa de receitas através da seleção de ingredientes                                                                                                                                              |
 | CR04                            | RF10  RF11  RF12  RF13     | O sistema deverá permitir a inserção de uma receita  O sistema deverá permitir a edição de uma receita   O sistema deverá permitir a visualização de uma receita  O sistema deverá permitir a exclusão de uma receita            |
