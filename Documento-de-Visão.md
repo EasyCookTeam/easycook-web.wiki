@@ -70,26 +70,9 @@ O _EasyCook_ é uma aplicação que tem por objetivo facilitar o acesso a receit
 
 #### 5.1 - Funcionais
 
-| Identificador da Característica | Identificador dos Requisitos | Descrição |
-|:---:|:---:|:---:|
-| CR01| RF01 | O sistema deverá permitir a criação de um perfil|
-| CR01| RF02 | O sistema deverá permitir a edição de um perfil|
-| CR01| RF03 | O sistema deverá permitir a visualização de um perfil|
-| CR01| RF04 | O sistema deverá permitir a exclusão de um perfil|
-| CR02| RF05 | O sistema deverá permitir a inserção de um ingrediente|
-| CR02| RF06 | O sistema deverá permitir a edição de um ingrediente|
-| CR02| RF07 | O sistema deverá permitir a visualização de um ingrediente|
-| CR02| RF08 | O sistema deverá permitir a exclusão de um ingrediente|
-| CR03| RF09 | O sistema deverá permitir a pesquisa de receitas através da seleção de ingredientes|
-| CR04| RF10 | O sistema deverá permitir a inserção de uma receita|
-| CR04| RF11 | O sistema deverá permitir a edição de uma receita|
-| CR04| RF12 | O sistema deverá permitir a visualização de uma receita|
-| CR04| RF13 | O sistema deverá permitir a exclusão de uma receita|
-| CR05| RF14 | O sistema deverá permitir a inserção de uma lista|
-| CR05| RF15 | O sistema deverá permitir a edição de uma lista
-| CR05| RF16 | O sistema deverá permitir a visualização de uma lista|
-| CR05| RF17 | O sistema deverá permitir a exclusão de uma lista|
+Os requisitos funcionais dos projetos estão mapeados na aba [_issues_](https://github.com/EasyCookTeam/easycook-web/issues) deste repositório.
 
+Nesta aba, possuem a separação por _sprints_ e são devidamente identificados por _labels_.
 
 #### 5.2 - Não-funcionais
 
