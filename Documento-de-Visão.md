@@ -72,8 +72,7 @@ O _EasyCook_ é uma aplicação que tem por objetivo facilitar o acesso a receit
 
 | Identificador da Característica | Identificador do Requisito | Descrição |
 |:---:|:---:|:---:|
-| CR01| RF01 | O sistema deverá permitir a criação de um perfil|
-      | RF02 | O sistema deverá permitir a edição de um perfil|
+| CR01| RF01           RF02| O sistema deverá permitir a criação de um perfil         O sistema deverá permitir a edição de um perfil|
 | CR02| Segurança | O sistema deverá fornecer o acesso dos usuários a seus respectivos tipos de perfis, apenas mediante apresentação de login e senha corretos|
 | CR03| Segurança | O sistema deverá fornecer o acesso dos usuários a seus respectivos tipos de perfis, apenas mediante apresentação de login e senha corretos|
 | CR04| Segurança | O sistema deverá fornecer o acesso dos usuários a seus respectivos tipos de perfis, apenas mediante apresentação de login e senha corretos|
