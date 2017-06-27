@@ -70,9 +70,15 @@ O _EasyCook_ é uma aplicação que tem por objetivo facilitar o acesso a receit
 
 #### 5.1 - Funcionais
 
-Os requisitos funcionais dos projetos estão mapeados na aba [_issues_](https://github.com/EasyCookTeam/easycook-web/issues) deste repositório.
+| Identificador da Característica | Identificador do Requisito | Descrição |
+|:---:|:---:|:---:|
+| CR01| RF01 | O sistema deverá permitir a criação de um perfil|
+      | RF02 | O sistema deverá permitir a edição de um perfil|
+| CR02| Segurança | O sistema deverá fornecer o acesso dos usuários a seus respectivos tipos de perfis, apenas mediante apresentação de login e senha corretos|
+| CR03| Segurança | O sistema deverá fornecer o acesso dos usuários a seus respectivos tipos de perfis, apenas mediante apresentação de login e senha corretos|
+| CR04| Segurança | O sistema deverá fornecer o acesso dos usuários a seus respectivos tipos de perfis, apenas mediante apresentação de login e senha corretos|
+| CR05| Segurança | O sistema deverá fornecer o acesso dos usuários a seus respectivos tipos de perfis, apenas mediante apresentação de login e senha corretos|
 
-Nesta aba, possuem a separação por _sprints_ e são devidamente identificados por _labels_.
 
 #### 5.2 - Não-funcionais
 
