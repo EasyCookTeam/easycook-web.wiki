@@ -10,7 +10,7 @@ A entrega de software é incremental, por meio de uma série de iterações, que
 No contexto deste projeto, o time Scrum é composto por:
 - Gerente de projeto, similar a um _Scrum Master_ é o responsável por gerenciar a equipe, analisar a qualidade dos artefatos elaborados e realizar a integração entre todos os _stakeholders_;	 
 - Revisor, é o responsável por avaliar os artefatos produzidos durante o projeto, dando um _feedback_ para os desenvolvedores e o gerente, deste modo, auxiliando na manutenção da qualidade dos artefatos gerados;
-- desenvolvedores, são os responsáveis por desenvolver e testar o sistema de acordo com as regras predefinidas.
+- Desenvolvedores, são os responsáveis por desenvolver e testar o sistema de acordo com as regras predefinidas.
 
 #### _Sprints_
 
